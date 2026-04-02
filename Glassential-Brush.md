@@ -1,3 +1,5 @@
+[RU guide](https://piglinmine.com/guide/ispolzovanie-kisti-v-glassential-renewed-0F8dmy)
+
 **Since version 3.4.0, the Glassential Brush has been available in the mod.**
 
 You can use it to dye Colored Glass any color. You can also set its properties.
